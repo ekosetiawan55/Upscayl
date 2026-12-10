@@ -1,0 +1,268 @@
+[
+  {
+    "id": "01",
+    "category": "photo-clean",
+    "source": "1080p_explainer.jpg crop foto tengah (700,560)",
+    "degradation": "bicubic downscale 4x",
+    "hr": "images/HR/01-photo-clean-hr.png",
+    "lr": "images/LR/01-photo-clean-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "02",
+    "category": "photo-jpeg",
+    "source": "1080p_explainer.jpg crop foto (950,500)",
+    "degradation": "bicubic 4x + JPEG q35",
+    "hr": "images/HR/02-photo-jpeg-hr.png",
+    "lr": "images/LR/02-photo-jpeg-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "03",
+    "category": "photo-noise",
+    "source": "1080p_explainer.jpg crop foto (650,650)",
+    "degradation": "bicubic 4x + Gaussian noise sigma18 + JPEG q70",
+    "hr": "images/HR/03-photo-noise-hr.png",
+    "lr": "images/LR/03-photo-noise-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "04",
+    "category": "photo-blur",
+    "source": "1080p_explainer.jpg crop center-right",
+    "degradation": "bicubic 4x + blur radius1.2",
+    "hr": "images/HR/04-photo-blur-hr.png",
+    "lr": "images/LR/04-photo-blur-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "05",
+    "category": "photo-mixed",
+    "source": "1080p_explainer.jpg crop foto (1200,650)",
+    "degradation": "bicubic 4x + blur0.8 + noise sigma12 + JPEG q45",
+    "hr": "images/HR/05-photo-mixed-hr.png",
+    "lr": "images/LR/05-photo-mixed-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "06",
+    "category": "ui-text-clean",
+    "source": "screen1.png UI crop",
+    "degradation": "bicubic 4x",
+    "hr": "images/HR/06-ui-text-clean-hr.png",
+    "lr": "images/LR/06-ui-text-clean-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "07",
+    "category": "ui-text-jpeg",
+    "source": "screen1.png UI crop 2",
+    "degradation": "bicubic 4x + JPEG q40",
+    "hr": "images/HR/07-ui-text-jpeg-hr.png",
+    "lr": "images/LR/07-ui-text-jpeg-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "08",
+    "category": "anime-clean",
+    "source": "to_upscale.jpeg (asli 256px)",
+    "degradation": "bicubic downscale 4x (256->64)",
+    "hr": "images/HR/08-anime-clean-hr.png",
+    "lr": "images/LR/08-anime-clean-lr.png",
+    "hr_size": [
+      256,
+      256
+    ],
+    "lr_size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "09",
+    "category": "anime-jpeg",
+    "source": "sintetik flat shapes",
+    "degradation": "bicubic 4x + JPEG q50",
+    "hr": "images/HR/09-anime-jpeg-hr.png",
+    "lr": "images/LR/09-anime-jpeg-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "10",
+    "category": "digital-grad",
+    "source": "sintetik gradient halus",
+    "degradation": "bicubic 4x + JPEG q60",
+    "hr": "images/HR/10-digital-grad-hr.png",
+    "lr": "images/LR/10-digital-grad-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "11",
+    "category": "architecture-real",
+    "source": "Internet (Openverse): Amsterdam School architecture facade (Fons Heijnsbroek)",
+    "degradation": "bicubic downscale 4x",
+    "hr": "images/HR/11-architecture-real-hr.png",
+    "lr": "images/LR/11-architecture-real-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ],
+    "license": "CC0",
+    "source_url": "https://live.staticflickr.com/2819/10171600443_601ff35380_b.jpg"
+  },
+  {
+    "id": "12",
+    "category": "animal-fur",
+    "source": "Internet (Openverse): Close-up tabby cat (Openverse)",
+    "degradation": "bicubic downscale 4x",
+    "hr": "images/HR/12-animal-fur-hr.png",
+    "lr": "images/LR/12-animal-fur-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ],
+    "license": "CC0",
+    "source_url": "https://pd.w.org/2025/03/68567eadb44112052.08598756-2048x1365.jpg"
+  },
+  {
+    "id": "13",
+    "category": "night-real",
+    "source": "Internet (Openverse): City night street car (Openverse)",
+    "degradation": "bicubic 4x + Gaussian noise sigma15",
+    "hr": "images/HR/13-night-real-hr.png",
+    "lr": "images/LR/13-night-real-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ],
+    "license": "CC0",
+    "source_url": "https://live.staticflickr.com/1563/23698402814_b9bf85ae2a_b.jpg"
+  },
+  {
+    "id": "14",
+    "category": "portrait-real",
+    "source": "Internet (Openverse): Woman's face (Openverse)",
+    "degradation": "bicubic 4x + Gaussian noise sigma10",
+    "hr": "images/HR/14-portrait-real-hr.png",
+    "lr": "images/LR/14-portrait-real-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ],
+    "license": "CC0",
+    "source_url": "https://live.staticflickr.com/8726/29047364532_3cbc79306b_b.jpg"
+  },
+  {
+    "id": "15",
+    "category": "old-photo-real",
+    "source": "Internet (Openverse): Exterior of Residence of George W Callahan, 1904",
+    "degradation": "bicubic 4x + noise sigma8 + JPEG q55",
+    "hr": "images/HR/15-old-photo-real-hr.png",
+    "lr": "images/LR/15-old-photo-real-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ],
+    "license": "Public Domain (PDM)",
+    "source_url": "https://live.staticflickr.com/5083/5306717443_fd56ef602a_b.jpg"
+  },
+  {
+    "id": "16",
+    "category": "old-scratched",
+    "source": "HR bersih = item 11; LR = simulasi faded + goresan/debu pada foto yang sama",
+    "degradation": "simulasi foto lawas (faded+scratch+dust) lalu bicubic 4x",
+    "hr": "images/HR/16-old-scratched-hr.png",
+    "lr": "images/LR/16-old-scratched-lr.png",
+    "hr_size": [
+      512,
+      512
+    ],
+    "lr_size": [
+      128,
+      128
+    ]
+  }
+]
